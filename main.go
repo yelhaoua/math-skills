@@ -15,7 +15,6 @@ func main() {
 	}
 	Average := statics.Average(data)
 	Median := statics.Median(data)
-	fmt.Println(Median)
 	Variance := statics.Variance(data, Average)
 	Deviation := statics.Deviation(Variance)
 	fmt.Printf("Average: %d\n", int(math.Round(Average)))

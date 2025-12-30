@@ -20,7 +20,6 @@ func Splite(fileNmae string) []int {
 		if ind < len(arr)-1 {
 			num, err := strconv.Atoi(val)
 			if err != nil {
-				fmt.Println(err)
 				fmt.Println("data info in wrong")
 				return []int{}
 			}
