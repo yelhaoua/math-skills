@@ -9,6 +9,10 @@ import (
 )
 
 func main() {
+	if len(os.Args) != 2 {
+		fmt.Println("Invalide Inpute")
+		return
+	}
 	data := statics.Splite(os.Args[1])
 	if len(data) == 0 {
 		return
